@@ -1,0 +1,29 @@
+{
+    "notifications": {
+        "new_user": true,
+        "card_info": true,
+        "force_sub": true,
+        "courses": true,
+        "lessons": true,
+        "tests": true,
+        "admins": true,
+        "settings": true,
+        "broadcast": true
+    },
+    "bot_enabled": true,
+    "bot_off_message": "Bot vaqtincha ishlamayapti. Keyinroq qayta urinib ko'ring.",
+    "card_number": "8600 0000 0000 0000",
+    "card_holder": "F.I.SH",
+    "force_subscription": false,
+    "required_channels": [],
+    "test_enabled": true,
+    "questions_per_test": 10,
+    "passing_percent": 70,
+    "time_limit_minutes": 15,
+    "attempt_limit": 3,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_detailed_results": true,
+    "lesson_delay_enabled": false,
+    "lesson_delay_minutes": 120
+}
